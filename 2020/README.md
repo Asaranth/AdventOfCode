@@ -225,11 +225,11 @@
 ### Day 21 – Allergen Assessment
 #### Part 1
 - **Requirement:** Identify ingredients that cannot contain any listed allergens; return how many times those ingredients appear across all food items.
-- **Technique:**
+- **Technique:** Set intersection across food items: for each allergen, compute the intersection of ingredient sets from all foods listing that allergen to determine candidate ingredients, then count total appearances across all recipes of ingredients not present in any candidate set.
 
 #### Part 2
 - **Requirement:** Determine the exact ingredient containing each allergen, sort ingredients alphabetically by allergen name, and return them as a comma-separated list.
-- **Technique:**
+- **Technique:** Iterative constraint elimination: repeatedly identify allergens with exactly one candidate ingredient, assign the single match, and remove that ingredient from remaining candidate sets until all mappings are resolved, then sort alphabetically by allergen and format into a comma-separated string.
 
 ---
 

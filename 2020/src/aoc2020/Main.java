@@ -34,6 +34,7 @@ public class Main {
         SOLUTIONS.put(18, Day18::run);
         SOLUTIONS.put(19, Day19::run);
         SOLUTIONS.put(20, Day20::run);
+        SOLUTIONS.put(21, Day21::run);
     }
 
     static void main(String[] args) {
