@@ -192,33 +192,33 @@
 ### Day 18 – Operation Order
 #### Part 1
 - **Requirement:** Evaluate math expressions where addition and multiplication have equal precedence and evaluate left-to-right; return the sum of all expression results.
-- **Technique:**
+- **Technique:** Precedence climbing expression parsing: assign equal precedence (`1`) to `+` and `*`, evaluate binary operators left-to-right, and recursively evaluate parenthesised sub-expressions.
 
 #### Part 2
 - **Requirement:** Evaluate math expressions where addition has higher precedence than multiplication; return the sum of all expression results.
-- **Technique:**
+- **Technique:** Custom operator precedence parsing: adjust precedence weights giving addition higher precedence (`2`) than multiplication (`1`) in the precedence climbing evaluator so additions bind tighter than multiplications.
 
 ---
 
 ### Day 19 – Monster Messages
 #### Part 1
 - **Requirement:** Determine how many received messages completely match rule `0` based on the rule definitions.
-- **Technique:**
+- **Technique:** Recursive regex expansion: translate acyclic grammar rules into nested non-capturing regex groups (`(?:...)`) with memoization, anchor with `^` and `$`, and match messages using regular expressions.
 
 #### Part 2
 - **Requirement:** Update rules `8` and `11` to be recursive (`8: 42 | 42 8` and `11: 42 31 | 42 11 31`); count how many messages match rule `0`.
-- **Technique:**
+- **Technique:** Memorised recursive descent parsing: evaluate grammar rule branches by tracking sets of valid intermediate character indices after each sub-rule match, caching `(ruleId, index)` states to handle recursive rules and verify if any parse path completely consumes the message.
 
 ---
 
 ### Day 20 – Jurassic Jigsaw
 #### Part 1
 - **Requirement:** Reassemble image tiles by matching edge patterns; find the four corner tiles and return the product of their IDs.
-- **Technique:**
+- **Technique:** Edge matching and neighbour adjacency mapping: extract perimeter edge strings (and their reversals) for each tile, count matching edges between all tile pairs, and identify the four corner tiles as those with exactly two matched neighbours to compute the product of their IDs.
 
 #### Part 2
 - **Requirement:** Reconstruct the complete image without tile borders, search for sea monster patterns across orientations, and count the remaining `#` habitats (water roughness).
-- **Technique:**
+- **Technique:** Backtracking grid assembly and 2D pattern matching: assemble oriented tiles using candidate neighbour sets and edge alignment, strip outer tile borders into a unified image grid, scan all 8 rotation/reflection orientations for the sea monster pattern template, and subtract monster `#` cells from total hashes to determine water roughness.
 
 ---
 
