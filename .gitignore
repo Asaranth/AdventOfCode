@@ -1,18 +1,44 @@
-# Ignore .env and settings.json
+# Local configuration and puzzle input
 .env
 appsettings.json
-
-# Ignore data and build directories
-bin/
-obj/
-target/
 data/
-node_modules/
-__pycache__/
-dist-newstyle/
-.stack-work/
+
+# Shared build output
+build/
 out/
 
-# Ignore IntelliJ IDEA configuration
+# .NET
+bin/
+obj/
+
+# Rust
+target/
+
+# JavaScript
+node_modules/
+
+# Python
+__pycache__/
+
+# Haskell
+dist-newstyle/
+.stack-work/
+
+# C++ and CMake
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# IDE and assistant configuration
 .idea/
 .junie/

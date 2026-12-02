@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 4.4)
+project(2026)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(day01 01.cpp Utils.cpp)
+add_executable(day02 02.cpp Utils.cpp)
+
+foreach(day_target IN ITEMS day01 day02)
+    target_compile_definitions(${day_target} PRIVATE AOC_PROJECT_DIR="${CMAKE_CURRENT_SOURCE_DIR}")
+    target_link_libraries(${day_target} PRIVATE winhttp)
+endforeach()

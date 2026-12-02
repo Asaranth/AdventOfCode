@@ -43,3 +43,8 @@ languages:
     label: Haskell
     linguist: Haskell
     logo: haskell
+
+  2026:
+    label: C++
+    linguist: C++
+    logo: cplusplus
