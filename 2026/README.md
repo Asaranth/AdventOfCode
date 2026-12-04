@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-4%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-6%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Dusty Shed
 
@@ -23,5 +23,29 @@
 #### Part 2
 - **Requirement:** Rearrange the instructions to maximize the total distance traveled.
 - **Technique:** An optimal order visits waypoint groups in reverse cycle order. Instead of rearranging them, start with six moves per instruction and subtract the greatest reverse-cycle distance from `r` to any required waypoint.
+
+---
+
+### Day 03 - Foggy Forest
+
+#### Part 1
+- **Requirement:** Count grid-aligned squares with trees at all four corners.
+- **Technique:** For each tree, try each possible side length and check the other three corners.
+
+#### Part 2
+- **Requirement:** Count squares with trees at all four corners, including rotated squares.
+- **Technique:** From each topmost tree, try side offsets and their perpendicular offsets, checking the other three corners once per square.
+
+---
+
+### Day 04 - Perilous Pier
+
+#### Part 1
+- **Requirement:** Sum the fewest repeating printer instructions needed to reproduce each damaged barcode, allowing any colour for unknown positions.
+- **Technique:** Try instruction lengths in ascending order, ensuring all known colours at each position modulo the length agree.
+
+#### Part 2
+- **Requirement:** Remove the line breaks and find the fewest instructions for the single damaged barcode.
+- **Technique:** Concatenate the lines and apply the same modulo-based compatibility check to the complete barcode.
 
 ---

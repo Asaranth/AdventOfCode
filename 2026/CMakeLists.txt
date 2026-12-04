@@ -6,8 +6,10 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(day01 01.cpp Utils.cpp)
 add_executable(day02 02.cpp Utils.cpp)
+add_executable(day03 03.cpp Utils.cpp)
+add_executable(day04 04.cpp Utils.cpp)
 
-foreach(day_target IN ITEMS day01 day02)
+foreach (day_target IN ITEMS day01 day02 day03 day04)
     target_compile_definitions(${day_target} PRIVATE AOC_PROJECT_DIR="${CMAKE_CURRENT_SOURCE_DIR}")
     target_link_libraries(${day_target} PRIVATE winhttp)
-endforeach()
+endforeach ()
