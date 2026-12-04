@@ -1,6 +1,6 @@
 
-# Stars: 420 ⭐
-<a href="./2026/"><img src="https://img.shields.io/badge/2026-04%2F24%20⭐-993300?style=for-the-badge&labelColor=2b2b2b" alt="2026"></a> <a href="./2026/"><img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"></a><br>
+# Stars: 424 ⭐
+<a href="./2026/"><img src="https://img.shields.io/badge/2026-08%2F24%20⭐-996600?style=for-the-badge&labelColor=2b2b2b" alt="2026"></a> <a href="./2026/"><img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"></a><br>
 <a href="./2025/"><img src="https://img.shields.io/badge/2025-24%2F24%20⭐-009900?style=for-the-badge&labelColor=2b2b2b" alt="2025"></a> <a href="./2025/"><img src="https://img.shields.io/badge/-Haskell-5e5086?style=for-the-badge&labelColor=2b2b2b&logo=haskell&logoColor=white" alt="Haskell"></a><br>
 <a href="./2024/"><img src="https://img.shields.io/badge/2024-50%2F50%20⭐-009900?style=for-the-badge&labelColor=2b2b2b" alt="2024"></a> <a href="./2024/"><img src="https://img.shields.io/badge/-Rust-dea584?style=for-the-badge&labelColor=2b2b2b&logo=rust&logoColor=white" alt="Rust"></a><br>
 <a href="./2023/"><img src="https://img.shields.io/badge/2023-50%2F50%20⭐-009900?style=for-the-badge&labelColor=2b2b2b" alt="2023"></a> <a href="./2023/"><img src="https://img.shields.io/badge/-Python-3572A5?style=for-the-badge&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python"></a><br>
