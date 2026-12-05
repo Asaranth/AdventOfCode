@@ -49,3 +49,15 @@
 - **Technique:** Concatenate the lines and apply the same modulo-based compatibility check to the complete barcode.
 
 ---
+
+### Day 05 - Rhythmic Factory
+
+#### Part 1
+- **Requirement:** Sum each distinct value reachable from zero with at most three button presses.
+- **Technique:** Simulate every button from each newly reached value for three rounds, using a set to count each value once.
+
+#### Part 2
+- **Requirement:** Sum each distinct value reachable with any number of button presses on a four-digit screen.
+- **Technique:** Explore reachable values until no new ones remain, ignoring button results above 9999.
+
+---
