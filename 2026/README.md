@@ -85,8 +85,10 @@
 #### Part 1
 
 - **Requirement:** Find the middle light in an odd-sized rectangular grid from its orthogonal connections.
-- **Technique:** Build bidirectional connections, then measure distances from two adjacent corners to reconstruct the
-  grid and select its middle light.
+- **Technique:** Parse each light's neighbours into bidirectional connections, then use breadth-first search to measure distances from a
+  corner and its nearest adjacent corner.
+  Derive each light's column from the difference between those distances and its row from its distance to the first
+  corner. For a single-row grid, use the distance from an endpoint directly. Select the middle light from the reconstructed grid.
 
 #### Part 2
 
