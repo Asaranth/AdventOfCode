@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-12%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-14%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Dusty Shed
 
@@ -97,3 +97,17 @@
   check lights 2 and 3, then transform light 2026's coordinates.
 
 ---
+
+### Day 07 - Lava Flows
+
+#### Part 1
+
+- **Requirement:** Find the coordinates of the shovel from the location instructions.
+- **Technique:** Parse absolute coordinates, offsets and midpoint relationships, then repeatedly resolve locations from
+  known coordinates, including by reversing offsets and midpoint relationships.
+
+#### Part 2
+
+- **Requirement:** Find the coordinates of `X` using the same location instructions.
+- **Technique:** Resolve what can be found directly, then express the remaining relationships as equations and eliminate
+  unknown locations until `X` can be determined. Locations with the same midpoint endpoints are treated as equivalent.
