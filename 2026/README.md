@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-16%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-18%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Dusty Shed
 
@@ -128,3 +128,19 @@
 - **Requirement:** Find the password after adding `100000000000000` to the starting position.
 - **Technique:** Reuse the same backward-tracing solver with 64-bit positions, avoiding construction of the enormous
   expanded string.
+
+---
+
+### Day 09 - Peaceful Parlor
+
+#### Part 1
+
+- **Requirement:** Deduce as many damaged mainboard traces as possible and calculate the print time of the known traces.
+- **Technique:** Track possible shapes for each tile and repeatedly eliminate shapes incompatible with neighbouring
+  connections, obstructions or board edges. Sum the position-adjusted print times of tiles with one known shape.
+
+#### Part 2
+
+- **Requirement:** Repair every damaged trace so that all traces form a single closed circuit, then calculate its print time.
+- **Technique:** Reuse the initial deductions, then search remaining shape choices with backtracking and further
+  propagation. Reject disconnected possibilities and premature loops until a single complete circuit is found.
