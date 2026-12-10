@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-18%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-20%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Dusty Shed
 
@@ -144,3 +144,50 @@
 - **Requirement:** Repair every damaged trace so that all traces form a single closed circuit, then calculate its print time.
 - **Technique:** Reuse the initial deductions, then search remaining shape choices with backtracking and further
   propagation. Reject disconnected possibilities and premature loops until a single complete circuit is found.
+
+---
+
+### Day 10 - Icy Expanse
+
+#### Part 1
+
+- **Requirement:** Find the fewest total individual moves needed to get each robot into its own shelter in each region,
+  then multiply the region totals.
+- **Technique:** Model each region as a minimum-cost flow graph, with movement edges costing one per move and shelters
+  limited to one robot. Find a minimum-cost flow for all robots.
+
+#### Part 2
+
+- **Requirement:** Find the fewest broadcast instructions needed to place all robots in their own shelters simultaneously
+  in each region, then multiply the instruction counts.
+- **Technique:** Use A* to search robot arrangements, simulating each shared direction and allowing robots to leave
+  shelters. Precompute distances to the nearest shelter and use the greatest robot distance as a lower bound.
+
+---
+
+### Day 11
+
+#### Part 1
+
+- **Requirement:**
+- **Technique:**
+
+#### Part 2
+
+- **Requirement:**
+- **Technique:**
+
+---
+
+### Day 12
+
+#### Part 1
+
+- **Requirement:**
+- **Technique:**
+
+#### Part 2
+
+- **Requirement:**
+- **Technique:**
+
