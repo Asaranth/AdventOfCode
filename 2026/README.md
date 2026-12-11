@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-20%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-22%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Dusty Shed
 
@@ -165,17 +165,20 @@
 
 ---
 
-### Day 11
+### Day 11 - Sprawling Warehouse
 
 #### Part 1
 
-- **Requirement:**
-- **Technique:**
+- **Requirement:** Run the warehouse instructions starting with accumulator value `2026` and report the final value.
+- **Technique:** Parse each operation and optional condition, then execute the instructions in order, evaluating each
+  condition against the current accumulator.
 
 #### Part 2
 
-- **Requirement:**
-- **Technique:**
+- **Requirement:** Count all integer starting values that produce `2026` after running the instructions.
+- **Technique:** Work backwards from `2026` through the instructions, tracking inclusive ranges of possible values.
+  Reverse applied operations, account for skipped conditional operations, and merge overlapping or adjacent ranges to
+  count distinct starting values without enumerating each one.
 
 ---
 
