@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-22%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-C++-f34b7d?style=for-the-badge&labelColor=2b2b2b&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/⭐-24%2F24%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Dusty Shed
 
@@ -85,10 +85,12 @@
 #### Part 1
 
 - **Requirement:** Find the middle light in an odd-sized rectangular grid from its orthogonal connections.
-- **Technique:** Parse each light's neighbours into bidirectional connections, then use breadth-first search to measure distances from a
+- **Technique:** Parse each light's neighbours into bidirectional connections, then use breadth-first search to measure
+  distances from a
   corner and its nearest adjacent corner.
   Derive each light's column from the difference between those distances and its row from its distance to the first
-  corner. For a single-row grid, use the distance from an endpoint directly. Select the middle light from the reconstructed grid.
+  corner. For a single-row grid, use the distance from an endpoint directly. Select the middle light from the
+  reconstructed grid.
 
 #### Part 2
 
@@ -141,7 +143,8 @@
 
 #### Part 2
 
-- **Requirement:** Repair every damaged trace so that all traces form a single closed circuit, then calculate its print time.
+- **Requirement:** Repair every damaged trace so that all traces form a single closed circuit, then calculate its print
+  time.
 - **Technique:** Reuse the initial deductions, then search remaining shape choices with backtracking and further
   propagation. Reject disconnected possibilities and premature loops until a single complete circuit is found.
 
@@ -158,7 +161,8 @@
 
 #### Part 2
 
-- **Requirement:** Find the fewest broadcast instructions needed to place all robots in their own shelters simultaneously
+- **Requirement:** Find the fewest broadcast instructions needed to place all robots in their own shelters
+  simultaneously
   in each region, then multiply the instruction counts.
 - **Technique:** Use A* to search robot arrangements, simulating each shared direction and allowing robots to leave
   shelters. Precompute distances to the nearest shelter and use the greatest robot distance as a lower bound.
@@ -182,15 +186,14 @@
 
 ---
 
-### Day 12
+### Day 12 - Unfathomable Workshop
 
-#### Part 1
+#### Solution
 
-- **Requirement:**
-- **Technique:**
-
-#### Part 2
-
-- **Requirement:**
-- **Technique:**
+- **Requirement:** Starting with recursive room `T`, perform eight recursive expansions and deploy the remaining rooms
+  in mundane mode. Find the fewest orthogonal steps from any open cell on the left edge to one on the right edge.
+- **Technique:** Use breadth-first search to find distances between mundane room doorways, then combine these costs with
+  Dijkstra's algorithm through nine recursive layers. Each cost includes the step into the next room, so subtract one
+  from the final left-to-right cost. This assumes midpoint crossings yield the shortest path; it does not solve arbitrary
+  layouts with multiple usable openings on an expanded room's edge.
 
