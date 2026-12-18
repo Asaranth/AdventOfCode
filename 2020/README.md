@@ -1,6 +1,6 @@
 # Advent of Code 2020
 
-<img src="https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&labelColor=2b2b2b&logo=openjdk" alt="Java"> <img src="https://img.shields.io/badge/⭐-34%2F50%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
+<img src="https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&labelColor=2b2b2b&logo=openjdk" alt="Java"> <img src="https://img.shields.io/badge/⭐-50%2F50%20-409900?style=for-the-badge&labelColor=2b2b2b" alt="Stars">
 
 ### Day 01 – Report Repair
 #### Part 1
@@ -236,37 +236,37 @@
 ### Day 22 – Crab Combat
 #### Part 1
 - **Requirement:** Simulate the card game Combat between two players until one player wins; calculate the winning player's score.
-- **Technique:**
+- **Technique:** Queue-based card game simulation: model player decks using `Queue<Integer>` (`ArrayDeque`), compare top drawn cards in each round, enqueue winning and losing cards at the bottom of the winner's deck, and compute the final score by weighting cards from top to bottom.
 
 #### Part 2
 - **Requirement:** Simulate Recursive Combat with recursive sub-games and infinite game prevention rules; calculate the winning player's score.
-- **Technique:**
+- **Technique:** Recursive game simulation with cycle detection: record deck state configurations in a `Set<String>` per game to prevent infinite loops, trigger recursive sub-games with copied sub-decks when both players hold sufficient cards, and calculate the overall winner's score.
 
 ---
 
 ### Day 23 – Crab Cups
 #### Part 1
 - **Requirement:** Simulate 100 moves of the circular cup game with 9 cups; return the cup labels clockwise starting after cup 1.
-- **Technique:**
+- **Technique:** Circular successor array simulation: maintain an array `next[]` where `next[cup]` points to the clockwise neighbour cup, splice out 3 picked-up cups with $O(1)$ pointer reassignments, insert them after the destination cup, and collect labels following cup 1 after 100 moves.
 
 #### Part 2
 - **Requirement:** Simulate 10 million moves with one million cups; return the product of the two cup labels immediately clockwise of cup 1.
-- **Technique:**
+- **Technique:** Scaled circular list pointer manipulation: extend the initial cup sequence up to 1,000,000 cups, execute 10,000,000 moves using the $O(1)$ successor array updates, and compute the 64-bit product of the two labels following cup 1.
 
 ---
 
 ### Day 24 – Lobby Layout
 #### Part 1
 - **Requirement:** Follow hexagonal step directions from the origin to flip hexagonal floor tiles between white and black; return the number of black tiles.
-- **Technique:**
+- **Technique:** Coordinate-based hexagonal grid tracking: map directional steps (`e`, `w`, `ne`, `nw`, `se`, `sw`) using doubled coordinate vectors, parse path strings, and toggle coordinates in a `Set<Point>` to determine initial black tiles.
 
 #### Part 2
 - **Requirement:** Simulate 100 days of hexagonal cellular automaton state transitions; return the total number of black tiles.
-- **Technique:**
+- **Technique:** Hexagonal Game of Life cellular automaton simulation: compute adjacent neighbour counts across 6 hexagonal offsets using a frequency map (`Map<Point, Integer>`), apply black/white tile transition rules simultaneously over 100 iterations, and count remaining active black tiles.
 
 ---
 
 ### Day 25 – Combo Breaker
 #### Solution
 - **Requirement:** Determine the secret loop sizes for the card and door public keys using modular arithmetic and calculate the resulting encryption key.
-- **Technique:**
+- **Technique:** Discrete logarithm and modular exponentiation: iteratively transform the initial subject number 7 under modulo 20,201,227 to find the card's secret loop size, then transform the door's public key using that loop size to compute the shared encryption key.

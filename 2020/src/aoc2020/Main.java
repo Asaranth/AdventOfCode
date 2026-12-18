@@ -35,9 +35,13 @@ public class Main {
         SOLUTIONS.put(19, Day19::run);
         SOLUTIONS.put(20, Day20::run);
         SOLUTIONS.put(21, Day21::run);
+        SOLUTIONS.put(22, Day22::run);
+        SOLUTIONS.put(23, Day23::run);
+        SOLUTIONS.put(24, Day24::run);
+        SOLUTIONS.put(25, Day25::run);
     }
 
-    static void main(String[] args) {
+    public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         LOGGER.info("Enter the day number you want to run (1-25): ");
 
